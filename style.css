@@ -1,0 +1,335 @@
+header {
+  animation-timeline: scrollBounceTimeline;
+  animation-name: headerBounce;
+  animation-duration: 1s;
+  animation-timing-function: cubic-bezier(0.25, 1.25, 0.5, 1);
+  animation-range: 0% 10%; /* only near top of scroll */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #f6f6f6;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+/*new code for scroll */
+header.large {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border-bottom: 1px solid rgba(220, 220, 220, 0.43);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  font-size: 16px;
+  transition: all 0.5s ease;
+  background-color: rgb(246, 246, 246);
+}
+header {
+  transition: all 0.4s ease;
+}
+
+.header-middle {
+  transition: all 0.5s ease;
+  opacity: 1;
+}
+
+.sub-header-bottom {
+  transition: bottom 0.4s ease-in-out;
+}
+header.small {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: white;
+  font-size: 16px;
+  border-bottom: 1px solid rgba(220, 220, 220, 0.43);
+}
+header.small .header-middle {
+  opacity: 0;
+}
+
+/* fade out while sliding */
+
+header.small .sub-header-bottom {
+  display: flex;
+  bottom: 16px;
+  max-width: 450px;
+  width: 90%;
+  min-width: 0;
+  transition: all 0.5s ease;
+  z-index: 2000;
+}
+header.small .add-guests {
+  font-size: 13px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.large {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border-bottom: 1px solid rgba(220, 220, 220, 0.43);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: rgba(241, 241, 241, 0.726);
+  font-size: 16px;
+}
+.sub-header-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 80px;
+  margin-top: 5px;
+  position: fixed;
+  top: 0;
+  left: 40px;
+  right: 40px;
+}
+.header-left {
+  display: flex;
+  max-width: 230px;
+  flex: 1;
+  align-items: center;
+}
+.aminur-logo {
+  height: 35px;
+}
+.header-middle {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+
+  max-width: 500px;
+  justify-content: center;
+  align-items: center;
+  transition: bottom 0.5s ease;
+}
+
+.experiences-container,
+.services-container,
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border-radius: 10px;
+  transition: background-color 0.14s;
+}
+
+.experiences-container:hover,
+.services-container:hover,
+.home-container:hover {
+  background-color: rgba(217, 217, 217, 0.645);
+  cursor: pointer;
+}
+.home-icon,
+.experiences-icon,
+.services-icon {
+  height: 35px;
+  margin-right: 10px;
+}
+.header-right {
+  height: 100%;
+  width: 100%;
+  max-width: 230px;
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  justify-content: flex-end;
+  column-gap: 20px;
+  align-items: center;
+  overflow: hidden;
+}
+.right-section-icon {
+  height: 18px;
+}
+.globe-container,
+.hamburger-container {
+  margin-left: -10px;
+  padding: 10px 10px;
+  object-fit: cover;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(181, 181, 181, 0.292);
+}
+
+/* here is second header code */
+.sub-header-bottom {
+  border: 1px solid rgba(155, 155, 155, 0.64);
+  height: 65px;
+  position: absolute;
+  bottom: 45px;
+  width: 90%;
+  max-width: 800px;
+  min-width: 0;
+  margin: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  background-color: white;
+  border-radius: 35px;
+  overflow: hidden;
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.155);
+  z-index: 2002;
+  transition: bottom 0.5s ease;
+}
+.destinations-container,
+.dates-container,
+.guests-container {
+  background-color: white;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border-right: 1px solid rgb(232, 232, 232);
+  padding-left: 20px;
+  transition: background-color 0.3s ease-in-out;
+}
+.guests-container {
+  border-right: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.destinations-container:hover,
+.dates-container:hover,
+.guests-container:hover {
+  background-color: rgba(209, 209, 209, 0.755);
+}
+.where,
+.when,
+.who {
+  font-size: 14px;
+  font-family: Arial;
+}
+.search-destinations,
+.add-dates,
+.add-guests {
+  font-size: 14px;
+  color: gray;
+  padding-top: 3px;
+}
+.search-icon-container {
+  height: 50px;
+  margin-right: 9px;
+  overflow: hidden;
+  border-radius: 30px;
+}
+
+.search-icon {
+  height: 50px;
+}
+.search-icon:hover {
+  filter: brightness(0.7);
+}
+.header {
+  transition: bottom 0.5s ease;
+}
+.become-a-host {
+  display: flex;
+  flex: 1;
+  opacity: 1;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+@media (max-width: 1125px) {
+  .become-a-host {
+    opacity: 0;
+    visibility: hidden;
+  }
+  .sub-header-top {
+    left: 20px;
+    right: 20px;
+    transition: all 0.5s ease;
+  }
+}
+
+@media (max-width: 738px) {
+  .header {
+    height: 100px;
+    transition: all 0.5s ease;
+  }
+  .sub-header-top {
+    display: none;
+    transition: all 0.5s ease;
+  }
+
+  header.large {
+    height: 100px;
+    transition: all 0.5s ease;
+  }
+  .sub-header-bottom {
+    bottom: 20px; /* move search bar up slightly for balance */
+    width: 95%;
+    max-width: 600px;
+    height: 60px;
+    transition: all 0.5s ease;
+  }
+  .where,
+  .when,
+  .who {
+    font-size: 12px;
+    font-family: Arial;
+    transition: all 0.5s ease;
+  }
+  .search-destinations,
+  .add-dates,
+  .add-guests {
+    font-size: 13px;
+    color: gray;
+    padding-top: 3px;
+    transition: all 0.5s ease;
+  }
+  .search-icon {
+    height: 45px;
+    transition: all 0.5s ease;
+  }
+  .search-icon-container {
+    height: 45px;
+    margin-right: 9px;
+    overflow: hidden;
+    border-radius: 30px;
+    transition: all 0.5s ease;
+  }
+}
+
+@media (min-width: 1125px) and (max-width: 1900px) {
+  .become-a-host {
+    opacity: 1;
+  }
+  .sub-header-top {
+    left: 20px;
+    right: 20px;
+    transition: all 0.5s ease;
+  }
+}

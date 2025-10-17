@@ -1,0 +1,9 @@
+body {
+  height: 2000px;
+  padding-top: 210px;
+}
+@media (min-width: 0px) and (max-width: 741px) {
+  body {
+    padding-top: 110px;
+  }
+}

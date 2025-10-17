@@ -1,0 +1,104 @@
+.hotel-body {
+  height: auto;
+  padding: 4px;
+}
+.hotel-container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 22px 8px;
+  align-items: center;
+  justify-content: center;
+  row-gap: 22px;
+  box-sizing: border-box;
+  padding: 20px 60px;
+}
+.hotel-details {
+  padding-top: 5px;
+  padding: 4px;
+}
+/* this is the code every photo make same size */
+.hotel-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3.5;
+  object-fit: cover;
+  border-radius: 13px;
+  cursor: pointer;
+}
+.hotel-title {
+  font-family: Roboto, arial;
+  font-size: 14px;
+  font-weight: 500;
+}
+.date-price-star {
+  font-weight: normal;
+  color: gray;
+  font-family: Roboto, arial;
+  font-size: 13px;
+  padding-top: 3px;
+}
+.photo-container {
+  display: inline-block;
+  position: relative;
+}
+.guest-favorite {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.34);
+  backdrop-filter: Blur(5px);
+  color: rgb(244, 244, 244);
+  font-family: Roboto, arial;
+  font-size: 13px;
+  top: 10px;
+  left: 10px;
+  padding: 6px 11px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.11s ease;
+}
+.guest-favorite:hover {
+  background-color: rgba(255, 255, 255, 0.72);
+  color: black;
+  font-weight: 500;
+  transition: all 0.11s ease;
+}
+.heart {
+  display: flex;
+  height: 23px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  filter: brightness(0) invert(1);
+  transition: all 0.4s ease;
+}
+.heart:hover {
+  height: 25px;
+  transform: scale(1.1) rotate(5deg);
+  cursor: pointer;
+}
+
+@media (min-width: 0px) and (max-width: 741px) {
+  .hotel-container {
+    grid-template-columns: 1fr 1fr;
+    transition: all 0.14s ease;
+    padding: 0px 10px;
+  }
+}
+@media (min-width: 742px) and (max-width: 967px) {
+  .hotel-container {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    transition: all 0.14s ease;
+    padding: 20px 45px;
+  }
+}
+@media (min-width: 968px) and (max-width: 1128px) {
+  .hotel-container {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    transition: all 0.14s ease;
+    padding: 20px 50px;
+  }
+}
+@media (min-width: 1129px) and (max-width: 1135px) {
+  .hotel-container {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    transition: all 0.14s ease;
+  }
+}
